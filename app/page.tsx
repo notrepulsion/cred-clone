@@ -1,3 +1,4 @@
+import Header from '@/components/Header';
 import Hero from '@/components/sections/Hero';
 import Trustworthy from '@/components/sections/Trustworthy';
 import Download from '@/components/sections/Download';
@@ -13,23 +14,33 @@ import FAQ from '@/components/sections/FAQ';
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
-      <Hero />
-      <Trustworthy />
-      <Download />
-      <TrustSection />
-      <Benefits />
-      <CreditCards />
-      <Products />
-      <Rewards />
-      <Security />
-      <SocialProof />
-      <FinalCTA />
-      <FAQ />
-      
-      <footer className="py-12 px-6 text-center text-gray-500 border-t border-gray-800">
-        <p className="text-sm">© 2024 CRED Clone. This is a replica for demonstration purposes.</p>
-      </footer>
-    </main>
+    <>
+      <Header />
+      <main className="min-h-screen bg-black">
+        <Hero />
+        <Trustworthy />
+        <Download />
+        <TrustSection />
+        <Benefits />
+        <CreditCards />
+        <Products />
+        <Rewards />
+        <Security />
+        <SocialProof />
+        <FinalCTA />
+        <FAQ />
+        
+        <footer className="py-16 px-6 text-center text-gray-600 border-t border-gray-900">
+          <div className="max-w-4xl mx-auto">
+            <p className="text-xs mb-4">© 2024 CRED. This is a high-fidelity replica for demonstration purposes.</p>
+            <div className="flex flex-wrap justify-center gap-6 text-xs">
+              <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
+              <a href="#" className="hover:text-white transition-colors">Terms & Conditions</a>
+              <a href="#" className="hover:text-white transition-colors">Contact</a>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </>
   );
 }

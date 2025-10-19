@@ -9,21 +9,32 @@ export default function Download() {
   const isInView = useInView(ref, { once: true });
 
   return (
-    <section ref={ref} className="py-20 px-6">
+    <section ref={ref} className="py-32 px-6 bg-black">
       <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
-        animate={isInView ? { opacity: 1, scale: 1 } : {}}
-        transition={{ duration: 0.6 }}
-        className="max-w-4xl mx-auto text-center"
+        initial={{ opacity: 0, y: 30 }}
+        animate={isInView ? { opacity: 1, y: 0 } : {}}
+        transition={{ duration: 0.8 }}
+        className="max-w-5xl mx-auto text-center"
       >
-        <a
+        <motion.a
           href="https://app.cred.club/k63y/ciofyb98"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block px-16 py-6 bg-gradient-to-r from-purple-600 to-purple-800 text-white font-bold text-xl rounded-full hover:scale-105 transition-transform duration-300 shadow-2xl shadow-purple-500/50"
+          className="inline-block button-primary text-lg px-20 py-6"
+          whileHover={{ scale: 1.05, y: -3 }}
+          whileTap={{ scale: 0.98 }}
         >
           DOWNLOAD CRED
-        </a>
+        </motion.a>
+        
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={isInView ? { opacity: 1 } : {}}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="mt-8 text-sm text-gray-500 uppercase tracking-wider"
+        >
+          Available on iOS and Android
+        </motion.p>
       </motion.div>
     </section>
   );
